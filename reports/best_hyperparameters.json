@@ -1,0 +1,11 @@
+{
+    "best_parameters": {
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "units": 64
+    },
+    "best_cv_mse": 340.0455551147461,
+    "cross_validation": "3-fold expanding TimeSeriesSplit",
+    "scaling": "Scaler fitted separately inside each training fold",
+    "forecast_horizon": "1 trading day"
+}

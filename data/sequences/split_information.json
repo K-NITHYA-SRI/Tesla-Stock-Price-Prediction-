@@ -1,0 +1,11 @@
+{
+    "total_observations":2387,
+    "train_end":1670,
+    "validation_end":2028,
+    "lookback":60,
+    "forecast_horizons":[
+        1,
+        5,
+        10
+    ]
+}
