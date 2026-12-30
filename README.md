@@ -286,7 +286,7 @@ Deep-learning training and hyperparameter tuning may take time.
 - Implement walk-forward evaluation.
 - Investigate multivariate LSTM architectures.
 - Monitor performance on newer unseen market data.
-- Deploy the dashboard publicly.
+- Expand the dashboard with live market-data integration.
 
 ## 👩‍💻 Technologies Used
 
