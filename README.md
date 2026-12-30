@@ -6,6 +6,11 @@ A time-series forecasting project that analyzes historical Tesla (TSLA) stock pr
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.21-orange)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.69-red)
 ![Status](https://img.shields.io/badge/Project-Completed-success)
+## 🚀 Live Demo
+
+**Access the deployed Tesla AI Dashboard:**
+
+[Launch Tesla Stock Price Prediction Dashboard](https://urzdp5emqyafor5dz6gnem.streamlit.app/)
 
 ## 📌 Project Overview
 
