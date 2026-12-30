@@ -262,10 +262,10 @@ def show_prediction_chart(df, title):
         height=450
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     st.subheader("Prediction Records")
-    st.dataframe(df, use_container_width=True)
+    st.dataframe(df, width="stretch")
 
 
 # ==========================================================
@@ -358,7 +358,7 @@ if page == "🏠 Project Overview":
     fig.update_traces(line_color="#E82127")
     fig.update_layout(height=430)
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     st.subheader("Project Components")
 
@@ -441,7 +441,7 @@ elif page == "📈 Historical Stock Analysis":
             )
 
             fig.update_traces(line_color="#E82127")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
             if "Volume" in filtered.columns:
 
@@ -454,10 +454,10 @@ elif page == "📈 Historical Stock Analysis":
                 )
 
                 fig2.update_traces(marker_color="#454E5C")
-                st.plotly_chart(fig2, use_container_width=True)
+                st.plotly_chart(fig2, width="stretch")
 
             st.subheader("Historical Dataset")
-            st.dataframe(filtered, use_container_width=True)
+            st.dataframe(filtered, width="stretch")
 
 
 # ==========================================================
@@ -508,7 +508,7 @@ elif page == "📊 Exploratory Data Analysis":
         yaxis_title="Price (USD)"
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     st.subheader("Daily Returns")
 
@@ -521,7 +521,7 @@ elif page == "📊 Exploratory Data Analysis":
     )
 
     fig2.update_traces(line_color="#E82127")
-    st.plotly_chart(fig2, use_container_width=True)
+    st.plotly_chart(fig2, width="stretch")
 
     st.subheader("Rolling Volatility")
 
@@ -534,7 +534,7 @@ elif page == "📊 Exploratory Data Analysis":
     )
 
     fig3.update_traces(line_color="#2474B5")
-    st.plotly_chart(fig3, use_container_width=True)
+    st.plotly_chart(fig3, width="stretch")
 
     st.subheader("Feature Correlation")
 
@@ -549,7 +549,7 @@ elif page == "📊 Exploratory Data Analysis":
         title="Correlation Heatmap"
     )
 
-    st.plotly_chart(fig4, use_container_width=True)
+    st.plotly_chart(fig4, width="stretch")
 
 
 # ==========================================================
@@ -623,7 +623,7 @@ elif page == "⚙️ Tuned LSTM Analysis":
     if not tuned_results.empty:
 
         st.subheader("Tuned Model Evaluation")
-        st.dataframe(tuned_results, use_container_width=True)
+        st.dataframe(tuned_results, width="stretch")
 
     else:
         st.warning("Tuned LSTM evaluation report not found.")
@@ -664,7 +664,7 @@ elif page == "⚙️ Tuned LSTM Analysis":
                 template="plotly_white"
             )
 
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         else:
             st.warning("Learning history columns are not as expected.")
@@ -686,7 +686,7 @@ elif page == "🏆 Model Evaluation":
     else:
 
         st.subheader("Complete Model Evaluation Results")
-        st.dataframe(evaluation, use_container_width=True)
+        st.dataframe(evaluation, width="stretch")
 
         metric_options = ["MAE", "RMSE", "MAPE", "R2"]
 
@@ -714,7 +714,7 @@ elif page == "🏆 Model Evaluation":
                     template="plotly_white"
                 )
 
-                st.plotly_chart(fig, use_container_width=True)
+                st.plotly_chart(fig, width="stretch")
 
         st.subheader("Understanding the Evaluation Metrics")
 
