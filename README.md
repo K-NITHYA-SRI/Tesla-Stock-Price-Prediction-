@@ -190,11 +190,11 @@ Tesla_Stock_Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Tesla_Stock_Prediction.git
+git clone https://github.com/K-NITHYA-SRI/Tesla-Stock-Price-Prediction-.git
 cd Tesla_Stock_Prediction
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username after creating the repository.
+The repository is publicly available on GitHub.
 
 ### 2. Create a virtual environment
 
