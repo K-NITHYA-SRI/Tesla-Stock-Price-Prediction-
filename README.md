@@ -133,6 +133,27 @@ To run the dashboard:
 streamlit run app.py
 ```
 
+## Project Screenshots
+
+Screenshots of the interactive Tesla Stock Prediction dashboard.
+
+<table><tr>
+<td align="center"><img src="screenshots/Exploratory%20data%20analysis%202.png" width="420" alt="Exploratory Data Analysis 2"><br><b>Exploratory Data Analysis 2</b></td>
+<td align="center"><img src="screenshots/Exploratory%20data%20analysis.png" width="420" alt="Exploratory Data Analysis"><br><b>Exploratory Data Analysis</b></td>
+</tr><tr>
+<td align="center"><img src="screenshots/Historic%20Stock%20Analysis%202.png" width="420" alt="Historic Stock Analysis 2"><br><b>Historic Stock Analysis 2</b></td>
+<td align="center"><img src="screenshots/Historic%20Stock%20Analysis.png" width="420" alt="Historic Stock Analysis"><br><b>Historic Stock Analysis</b></td>
+</tr><tr>
+<td align="center"><img src="screenshots/LSTM%20predictions.png" width="420" alt="Lstm Predictions"><br><b>Lstm Predictions</b></td>
+<td align="center"><img src="screenshots/Model%20Evaluation%20.png" width="420" alt="Model Evaluation "><br><b>Model Evaluation </b></td>
+</tr><tr>
+<td align="center"><img src="screenshots/project%20overview.png" width="420" alt="Project Overview"><br><b>Project Overview</b></td>
+<td align="center"><img src="screenshots/Simple%20RNN%20Prediction.png" width="420" alt="Simple Rnn Prediction"><br><b>Simple Rnn Prediction</b></td>
+</tr><tr>
+<td align="center"><img src="screenshots/Tuned%20LSTM%20Analysis%202.png" width="420" alt="Tuned Lstm Analysis 2"><br><b>Tuned Lstm Analysis 2</b></td>
+<td align="center"><img src="screenshots/Tuned%20LSTM%20Analysis.png" width="420" alt="Tuned Lstm Analysis"><br><b>Tuned Lstm Analysis</b></td>
+</tr></table>
+
 ## 🗂️ Project Structure
 
 ```text
